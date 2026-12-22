@@ -1,6 +1,6 @@
-- 👋 Hi, I’m YaoYao
-- 👀 I’m interested in software development
-- 🌱 I’m currently learning data science
+- 👋 Hi, I’m Yaozhou Xiong a Freshman at the University of Florida seeking a degree in computer science
+- 👀 I’m interested in software development and ML
+- 🌱 I’m currently learning more about ML and SWE skills
 - 💞️ I’m looking to build cool projects
 - 📫 How to reach me yaozhou.xiong06@gmail.com
 
